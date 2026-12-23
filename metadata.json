@@ -1,0 +1,6 @@
+{
+  "name": "Dewdrop — Household Hydration",
+  "description": "Calm, zero-friction hybrid mobile household water reminder app with one-tap vessel logging, hands-free Siri and Google Assistant voice routing, goal-aware reminders, and complete cross-platform architecture blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
